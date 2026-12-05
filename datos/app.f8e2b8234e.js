@@ -1818,8 +1818,8 @@ function bindRealCompany(co){
 }
 
 (() => { const st = document.createElement("style"); st.textContent = `
-  .realb{display:inline-block;background:#E8F1FA;color:#0B4F8A;border:1px solid #b9d2ea;border-radius:6px;padding:1px 7px;font-size:.72rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase}
-  .legalnote{background:#F4F8FB;border:1px solid var(--line);border-left:4px solid #0B4F8A;border-radius:8px;padding:10px 12px;font-size:.86rem;color:#1C2B39;margin-top:8px}
+  .realb{display:inline-block;background:#E8F1FA;color:#0B508B;border:1px solid #b9d2ea;border-radius:6px;padding:1px 7px;font-size:.72rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase}
+  .legalnote{background:#F4F8FB;border:1px solid var(--line);border-left:4px solid #0B508B;border-radius:8px;padding:10px 12px;font-size:.86rem;color:#1C2B39;margin-top:8px}
 `; document.head.appendChild(st); })();
 
 /* =====================================================================
@@ -2288,9 +2288,9 @@ function bindNotify(){
   .catbody{padding:10px 12px;display:flex;flex-direction:column;gap:2px}
   .msgs{max-height:340px;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:8px;background:#F4F8FB;border-radius:10px;border:1px solid var(--line)}
   .msg{max-width:85%;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:.92rem}
-  .msg.me{align-self:flex-end;background:#E3F6F2;border-color:#bfe8de}
+  .msg.me{align-self:flex-end;background:#E8F1FA;border-color:#bfe8de}
   .msg span{display:block;font-size:.72rem;margin-top:3px}
-  .pill{display:inline-block;background:#14A38B;color:#fff;border-radius:999px;padding:1px 8px;font-size:.75rem;vertical-align:middle;font-family:'Public Sans',sans-serif}
+  .pill{display:inline-block;background:#1866B0;color:#fff;border-radius:999px;padding:1px 8px;font-size:.75rem;vertical-align:middle;font-family:'Public Sans',sans-serif}
   ul.plain{margin:0;padding-left:18px} ul.plain li{margin:3px 0}
   .trade .bar{grid-template-columns:minmax(0,1.3fr) minmax(40px,1fr) auto}
   .trade .bar .num{font-size:.82rem;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -2611,7 +2611,7 @@ function vApoyos(){
 function bindApoyos(){ const c = $("#ap-cta"); if(c) c.onclick = (e) => { e.preventDefault(); S.mode = "buyers"; go("buscar"); }; }
 
 (() => { const st = document.createElement("style"); st.textContent = `
-  .trm{display:inline-block;background:#E3F6F2;border:1px solid #bfe8de;border-radius:999px;padding:2px 10px;font-size:.84rem;white-space:nowrap}
+  .trm{display:inline-block;background:#E8F1FA;border:1px solid #bfe8de;border-radius:999px;padding:2px 10px;font-size:.84rem;white-space:nowrap}
   @media (min-width:901px){ .nav a{padding:8px 7px;font-size:.88rem} .nav a.cta{padding:7px 9px} .lang button{padding:5px 7px} }
   @media (min-width:901px){ .brand .wm b{font-size:1.15rem} .nav a{padding:7px 5px;font-size:.84rem} }
   @media (min-width:901px) and (max-width:1180px){ .nav a{padding:7px 5px;font-size:.8rem} .brand .wm b{font-size:1.02rem} .brand svg{width:30px;height:30px} .brand{gap:6px} }
@@ -3160,7 +3160,7 @@ function vDashboard(){
   .fair{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;background:#fff;border:1px solid var(--line,#dde5ea);border-radius:14px;padding:14px}
   .fair.past{opacity:.6}
   .fair h3{margin:0;font-size:1.15rem}
-  .fd{background:#E3F6F2;border-radius:12px;text-align:center;padding:8px 4px;align-self:start}
+  .fd{background:#E8F1FA;border-radius:12px;text-align:center;padding:8px 4px;align-self:start}
   .fd b{display:block;font-size:1.5rem;line-height:1} .fd span{font-size:.8rem;text-transform:uppercase}
   .toolcard{display:block;text-decoration:none;color:inherit} .toolcard:hover{border-color:var(--brand,#1E3A4C)}
   .fun{display:grid;grid-template-columns:120px minmax(0,1fr) 34px;gap:8px;align-items:center;margin:6px 0;font-size:.9rem}
@@ -3536,7 +3536,7 @@ const _demoRatings = demoRatings; demoRatings = function(co){ return co.register
 const _ratingSection = ratingSection;
 ratingSection = function(co){ let h = _ratingSection(co); if(co.registered && co.rating) h = h.replace(`<h2>${t("rt_title")}</h2>`, `<h2>${t("rt_title")}</h2><p style="margin:0 0 8px"><b>${t("rt_avg",{a:String(co.rating.avg).replace(".", LANG==="en"?".":","), n:co.rating.n})}</b></p>`); return h; };
 const _vCompany = vCompany;
-vCompany = function(id){ let h = _vCompany(id); const co = getCo(id); if(co && co.registered) h = h.replace(`${roleTag(co.role)}`, `${roleTag(co.role)}<span class="realb" style="background:#E3F6F2;color:#0F6B57;border-color:#bfe8de">${t("registered")}</span>`); return h; };
+vCompany = function(id){ let h = _vCompany(id); const co = getCo(id); if(co && co.registered) h = h.replace(`${roleTag(co.role)}`, `${roleTag(co.role)}<span class="realb" style="background:#E8F1FA;color:#0F6B57;border-color:#bfe8de">${t("registered")}</span>`); return h; };
 const _oppCard = oppCard;
 oppCard = function(o){ let h = _oppCard(o); if(o.coId && o.coId.startsWith("g_")) h = h.replace(` <span class="demo">${t("demo")}</span>`, ""); return h; };
 allOpps = function(){ const mine = myOpps().filter(o => o.status!=="pending").map(o => ({...o, mine:true})); const prop = EMPRESA ? "g_"+EMPRESA.id : ""; return [...mine, ...((PUB && PUB.opps) || []).filter(o => o.coId!==prop)]; };
