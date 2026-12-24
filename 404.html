@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>
-/* Página en GitHub Pages, servidor en Render. Si el servidor está dormido, se abre la pantalla de espera de SkyNet Genesis */
+/* Página en GitHub Pages, servidor en Azure. Si el servidor está dormido, se abre la pantalla de espera de SkyNet Genesis */
 (function(){
-  var h = location.hostname, API = h === "127.0.0.1" ? "http://localhost:3900" : "https://globaltradefinder.onrender.com";
+  var h = location.hostname, API = h === "127.0.0.1" ? "http://localhost:3900" : "https://globaltrade.apps.skynetgenesis.com";
   if (!/(^|\.)skynetgenesis\.com$/.test(h) && h !== "127.0.0.1") return;
   window.GTF_API = API;
   var k = "gtf-abrir", ya = 0; try { ya = +sessionStorage.getItem(k) || 0; } catch (e) {}
